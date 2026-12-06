@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar Hadir</title>
+  <link rel="stylesheet" href="absensi.css">
+</head>
+<body>
+  <header>
+    <h1>Daftar Hadir Mahasiswa</h1>
+    <p>Manajemen 2026 Ganjil • Universitas PGRI Argopuro Jember</p>
+  </header>
+
+  <section class="kartu">
+    <label for="pertemuan">Pilih pertemuan:</label>
+    <select id="pertemuan"></select>
+    <p id="tanggal"></p>
+  </section>
+
+  <section id="daftar"></section>
+
+  <h2>Rekap Kehadiran</h2>
+  <div class="tabel-wrap">
+    <table id="rekap"></table>
+  </div>
+
+  <button id="reset">Hapus Semua Data</button>
+  <script src="absensi.js"></script>
+</body>
+</html>
